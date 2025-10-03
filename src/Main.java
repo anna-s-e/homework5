@@ -1,12 +1,11 @@
 public class Main {
     public static void main(String[] args) {
         System.out.println("Задание 1");
-        byte clientOS = 0;
+        byte clientOS = 1;
         if (clientOS == 0) {
             System.out.println("Установите версию приложения для iOS по ссылке");
-        } else if (clientOS == 1) {
+        } else
             System.out.println("Установите версию приложения для Android по ссылке");
-        } else System.out.println("Введите правильное значение");
         System.out.println("Задание 2");
         clientOS = 1;
         int clientDeviceYear = 2013;
@@ -21,12 +20,10 @@ public class Main {
         } else
             System.out.println("Введите правильные значение");
         System.out.println("Задание 3");
-        int year = 2021;
-        if (year >= 1584) {
-            if (year % 4 == 0 && year % 100 != 0 || year % 400 == 0) {
-                System.out.println("Год високосный");
-            } else System.out.println("Год не високосный");
-        } else System.out.println("Еще не был введен високосный год");
+        int year = 2024;
+        if (year >= 1584 && year % 4 == 0 && year % 100 != 0 || year % 400 == 0) {
+            System.out.println("Год високосный");
+        } else System.out.println("Год не високосный");
         System.out.println("Задание 4");
         int deliveryDistance = 95;
         if (deliveryDistance > 0 && deliveryDistance <= 20) {
